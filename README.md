@@ -1,6 +1,6 @@
 # 🎵 StreamMiner — Association Rule Mining on Music Listening Behavior
 
-> Uncovering hidden listener patterns in real-world music streaming data using MSApriori with Multiple Minimum Support (MIS) thresholds.
+> Uncovering hidden listener patterns in real world music streaming data using MSApriori with Multiple Minimum Support (MIS) thresholds.
 
 ---
 
